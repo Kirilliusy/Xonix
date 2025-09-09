@@ -1,0 +1,3 @@
+Откройте XonixSDL2_VS2022_x64.sln в Visual Studio 2022.
+Установите NuGet пакеты SDL2, SDL2_ttf, SDL2_mixer.
+Соберите проект в x64 и запустите.
